@@ -3,7 +3,7 @@
 body {
     /* Cambiamos la fuente global a "Inter", la tipografía más usada en apps modernas */
     font-family: 'Inter', sans-serif; 
-    background-color: #929292;
+    background-color: #7ce7f1;
     /* ... mantienen el resto de las propiedades del body ... */
 }
 
